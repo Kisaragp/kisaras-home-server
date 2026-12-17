@@ -63,6 +63,9 @@ For a beginner, I would start with a compatible used PC under £100 if possible 
 
 A single motion-triggered automation combines an audible alert with workstation protection. Sensor locations and exact trigger details are omitted from this public overview.
 
+## Home Assistant dashboard
+
+The Home Assistant sidebar showed these views and panels: Tablet, Map, Overview, Energy, Activity, History, Atlas, go2rtc, Media, PadSpan HA, Spatial Context, Tailscale, Terminal, and To-do lists. These are labels visible in the dashboard, not a verified list of configured integrations.
 ## Architecture
 
 <!-- Add a simple diagram of the major components and data flow. Keep addresses, hostnames, and access details generic. -->
