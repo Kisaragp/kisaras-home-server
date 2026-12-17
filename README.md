@@ -30,7 +30,7 @@ The Glances dashboard was checked on 2026-12-17 and reports:
 These are dashboard observations, not confirmed physical specifications; the monitored system may be a container or virtual machine. Hostname, IP address, port, process details, and live usage readings are intentionally omitted.
 ## Hardware
 
-<!-- List components, what they do, and any build notes. Avoid serial numbers and purchase/account details. -->
+The NAS runs on an older Dell OptiPlex; the exact model is not yet known.
 
 ## Software and services
 
@@ -68,7 +68,7 @@ These are dashboard observations, not confirmed physical specifications; the mon
 
 ## Backups and recovery
 
-<!-- Explain what is backed up, where backups are stored, how often they run, and how restoration is tested. Do not include backup credentials or private locations. -->
+No separate backup is currently configured. The two 1 TB data drives are striped, so the pool has no drive-failure redundancy; failure of either drive can result in loss of the pool. Keep another copy of important data on a separate device or service before treating this NAS as its only home.
 
 ## Security and remote access
 
