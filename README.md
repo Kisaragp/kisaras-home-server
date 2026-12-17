@@ -92,6 +92,10 @@ Remote access is through Tailscale. Hostnames, URLs, IP addresses, and ports are
 
 *The screenshot is cropped to omit account details, port information, and live resource metrics.*
 
+![Homepage dashboard with network details removed](assets/homepage-dashboard.png)
+
+*Public network details and live system metrics have been removed.*
+
 ## License
 
 <!-- Choose a license if you want others to reuse this documentation or its examples. -->
