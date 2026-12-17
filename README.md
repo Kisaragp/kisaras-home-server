@@ -14,7 +14,7 @@ A public build log for documenting this home NAS/server: what it is made from, h
 | --- | --- |
 | NAS platform / OS | TrueNAS SCALE 27.0.1 |
 | CPU / memory | Intel Core i5-3470 @ 3.20 GHz; Glances reports 15.5 GiB visible memory (physical capacity unconfirmed) |
-| Storage | 2 × 1 TB drives configured as a stripe (no drive-failure redundancy); drive types to confirm |
+| Storage | 2 × 1 TB drives configured as a stripe (no drive-failure redundancy); separate 256 GB SSD for the TrueNAS SCALE system |
 | Network | <!-- general topology only; do not publish public IPs or sensitive details --> |
 | Power / cooling | <!-- optional --> |
 
