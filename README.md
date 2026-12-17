@@ -72,7 +72,7 @@ No separate backup is currently configured. The two 1 TB data drives are striped
 
 ## Security and remote access
 
-<!-- Describe the approach at a high level. Do not publish credentials, real access links, public IPs, or a detailed map of exposed services. -->
+Remote access is through a private VPN or tailnet; the specific product is not yet confirmed. Hostnames, URLs, IP addresses, and ports are intentionally omitted.
 
 ## Maintenance and monitoring
 
