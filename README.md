@@ -48,7 +48,7 @@ The NAS runs on an older Dell OptiPlex; the exact model is not yet known.
 | Radarr | Movie library automation |
 | Seerr | Media request management |
 
-A Home Assistant automation uses motion detection for an audible alert and workstation protection. Sensor locations and exact trigger conditions are omitted from this public overview.
+A single motion-triggered automation combines an audible alert with workstation protection. Sensor locations and exact trigger details are omitted from this public overview.
 
 ## Architecture
 
