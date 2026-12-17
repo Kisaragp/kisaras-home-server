@@ -88,7 +88,9 @@ Remote access is through Tailscale. Hostnames, URLs, IP addresses, and ports are
 
 ## Photos and diagrams
 
-<!-- Add reviewed images with identifying details removed. -->
+![TrueNAS Apps list, captured 2026-12-17](assets/truenas-apps.png)
+
+*The screenshot is cropped to omit account details, port information, and live resource metrics.*
 
 ## License
 
