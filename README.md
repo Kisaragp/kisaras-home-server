@@ -18,6 +18,16 @@ A public build log for documenting this home NAS/server: what it is made from, h
 | Network | <!-- general topology only; do not publish public IPs or sensitive details --> |
 | Power / cooling | <!-- optional --> |
 
+## Initial observations
+
+The Glances dashboard was checked on 2026-12-17 and reports:
+
+- 4 CPU cores visible to the monitored environment
+- 15.5 GiB total memory visible to the monitored environment
+- Intel GPU monitoring detected
+- Glances 5.0.0
+
+These are dashboard observations, not confirmed physical specifications; the monitored system may be a container or virtual machine. Hostname, IP address, port, process details, and live usage readings are intentionally omitted.
 ## Hardware
 
 <!-- List components, what they do, and any build notes. Avoid serial numbers and purchase/account details. -->
