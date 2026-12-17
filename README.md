@@ -4,8 +4,6 @@ I'm an 18-year-old sixth form student who started building this home server when
 
 A public build log documenting what this home server is made from, how it is configured, and what I have learned building and maintaining it.
 
-> **Before publishing:** Never commit passwords, tokens, private keys, recovery codes, personal files, or unredacted configuration backups. Review screenshots and examples for public IPs, private hostnames, usernames, and other identifying details. Use placeholders in public examples.
-
 ## Overview
 
 A home server built and expanded over time, primarily used for media streaming with Jellyfin, photo management with Immich, and file sync with Nextcloud.
