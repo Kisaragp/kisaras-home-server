@@ -36,7 +36,7 @@ The NAS runs on an older Dell OptiPlex; the exact model is not yet known.
 
 | Service | Purpose |
 | --- | --- |
-| Home Assistant | VM on the NAS; tablet dashboard with device controls and energy/media views |
+| Home Assistant | Home Assistant OS in a TrueNAS VM; tablet dashboard with device controls and energy/media views |
 | Glances | System monitoring |
 | Homepage | Home-server dashboard |
 | Immich | Photo and video library |
