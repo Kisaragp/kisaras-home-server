@@ -36,7 +36,16 @@ These are dashboard observations, not confirmed physical specifications; the mon
 
 | Service | Purpose | Notes |
 | --- | --- | --- |
-| <!-- service --> | <!-- purpose --> | <!-- omit credentials and private URLs --> |
+| Glances | System monitoring | Running when checked in TrueNAS Apps (2026-12-17) |
+| Homepage | Home-server dashboard | Running when checked in TrueNAS Apps (2026-12-17) |
+| Immich | Photo and video library | Running when checked in TrueNAS Apps (2026-12-17) |
+| Jellyfin | Media server | Running when checked in TrueNAS Apps (2026-12-17) |
+| n8n | Workflow automation | Running when checked in TrueNAS Apps (2026-12-17) |
+| Nextcloud | File sync and collaboration | Running when checked in TrueNAS Apps (2026-12-17) |
+| Prowlarr | Indexer management | Running when checked in TrueNAS Apps (2026-12-17) |
+| qBittorrent | BitTorrent client | Running when checked in TrueNAS Apps (2026-12-17) |
+| Radarr | Movie library automation | Running when checked in TrueNAS Apps (2026-12-17) |
+| Seerr | Media request management | Running when checked in TrueNAS Apps (2026-12-17) |
 
 ## Architecture
 
