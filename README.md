@@ -1,4 +1,4 @@
-# Kisara's Home Server
+# Kisara's Home Lab
 
 I'm an 18-year-old sixth form student who started building this home server when I was 14, using limited equipment and learning as I went. This repository is a beginner-friendly record of what I built, what I learned, and how you can do it too with your own hardware and a willingness to experiment.
 
