@@ -2,7 +2,7 @@
 
 I'm an 18-year-old sixth form student who started building this home server when I was 14, using limited equipment and learning as I went. This repository is a beginner-friendly record of what I built, what I learned, and how you can do it too with your own hardware and a willingness to experiment.
 
-A public build log for documenting this home NAS/server: what it is made from, how it is configured, and what I learned building and maintaining it. This repository is a starter template; replace the prompts below with details you have reviewed and are comfortable sharing.
+A public build log documenting what this home server is made from, how it is configured, and what I have learned building and maintaining it.
 
 > **Before publishing:** Never commit passwords, tokens, private keys, recovery codes, personal files, or unredacted configuration backups. Review screenshots and examples for public IPs, private hostnames, usernames, and other identifying details. Use placeholders in public examples.
 
@@ -10,11 +10,11 @@ A public build log for documenting this home NAS/server: what it is made from, h
 
 A home server built and expanded over time, primarily used for media streaming with Jellyfin, photo management with Immich, and file sync with Nextcloud.
 
-I started with a low-budget, second-hand setup at age 14, then kept adding hardware and learning from each part of the build. The server has since grown into a home platform for media, photos, files, smart-home controls, and automation.
+I started at 14 with an old PC and a small budget, mainly wanting to experiment. I built it up gradually, reusing parts from other computers and adding one service at a time. Tailscale was my first app; after that I added Home Assistant to control devices in one place, then Immich, Jellyfin, and Nextcloud.
 
 The goal of this project is to show that a useful home server does not need to start expensive. A used PC, a little storage, and room to learn can be enough to begin.
 
-I used to pay for iCloud and Google Drive for storage. I now use my own server for the same kind of photo and file storage, with Immich for my photo and video library and Nextcloud for file sync, so I no longer pay for either subscription.
+I used to pay for iCloud and Google Drive. I exported and downloaded my photos from iCloud and Google Photos, uploaded them to Immich, and checked that my library was there before cancelling. I now use my own server for my photos and files, and no longer pay for either subscription. Immich is the service I use most, and moving my photo library is the part of the project I am most proud of.
 
 ## At a glance
 
@@ -40,9 +40,9 @@ These are dashboard observations, not confirmed physical specifications; the mon
 
 The NAS runs on an older desktop Dell OptiPlex; the exact model is not yet known.
 
-The starting setup had 8 GB of RAM and 1 TB of storage or less. The memory was expanded to 16 GB by adding a RAM stick sourced from another old computer. The system uses TrueNAS SCALE and has 16 GB of memory for its current mix of apps.
+The early setup had 8 GB of RAM and 1 TB of storage or less. With only 8 GB, I initially ran Tailscale; I later added a RAM stick from another old computer to reach 16 GB, which my current apps need. I also added a second 1 TB drive that came from another old computer.
 
-For a beginner, a useful starting point is a compatible used PC with at least 8 GB of RAM. A budget under £100 may be possible for the starting computer, while storage, drives, and future upgrades add to the cost.
+For a beginner, I would start with a compatible used PC under £100 if possible and use what is already available. My own upgrades have mostly come from reused or free parts.
 
 ## Software and services
 
@@ -51,14 +51,15 @@ For a beginner, a useful starting point is a compatible used PC with at least 8 
 | Home Assistant | Home Assistant OS in a TrueNAS VM; tablet dashboard with device controls and energy/media views |
 | Glances | System monitoring |
 | Homepage | Home-server dashboard |
-| Immich | Photo and video library |
+| Immich | Photo and video library; the service I use most |
 | Jellyfin | Media server |
 | n8n | Workflow automation |
-| Nextcloud | File sync and collaboration |
+| Nextcloud | Accessing TrueNAS files through a web interface instead of SMB, including remotely over Tailscale |
 | Prowlarr | Indexer management |
 | qBittorrent | BitTorrent client |
 | Radarr | Movie library automation |
 | Seerr | Media request management |
+| Tailscale | Private remote access to server apps without opening ports to the public internet |
 
 A single motion-triggered automation combines an audible alert with workstation protection. Sensor locations and exact trigger details are omitted from this public overview.
 
@@ -80,7 +81,7 @@ A single motion-triggered automation combines an audible alert with workstation 
 
 ## Storage and data protection
 
-<!-- Describe the storage layout, redundancy (if any), snapshots, and recovery process. Redundancy is not a backup. -->
+The two 1 TB data drives are currently striped, so the pool has no drive-failure redundancy. I am researching adding more drives and moving to a redundant pool. Redundancy can help protect against a drive failure, but it does not replace a separate backup.
 
 ## Backups and recovery
 
@@ -90,17 +91,20 @@ The first backup priority is photos and videos. Important photos and documents s
 
 ## Security and remote access
 
-Remote access is through Tailscale. Hostnames, URLs, IP addresses, and ports are intentionally omitted.
+I use Tailscale to reach services such as Home Assistant and Nextcloud remotely without opening ports to the public internet. Hostnames, URLs, IP addresses, and ports are intentionally omitted.
 
 ## Maintenance and monitoring
 
-The server is checked and used most days. Future documentation should cover updates, health checks, storage alerts, app backups, and drive replacement.
+I use the server's services most days. Future documentation can cover routine updates, drive health checks, storage alerts, app backups, and drive replacement as I build out a maintenance routine.
 
 ## Lessons learned
 
 - Start small and add only the hardware and apps needed for your immediate use case.
-- Check RAM, storage, and power requirements before buying used hardware.
-- 8 GB of RAM was enough only for a minimal setup; the current app collection benefits from at least 16 GB.
+- Use what you have and add apps one at a time to solve needs that matter to you.
+- Check RAM, storage, and power requirements before buying used hardware. 8 GB of RAM was enough for my initial Tailscale-only setup; my current apps need at least 16 GB.
+- Reusing a RAM stick and a hard drive from old computers helped me expand without buying every part new.
+- I found the TrueNAS interface difficult to learn at first; YouTube tutorials helped me get comfortable with it. For apps, I learned through a mix of tutorials and experimenting.
+- Exporting and downloading my existing iCloud and Google Photos library, then uploading it to Immich, went smoothly. I verified the library before cancelling the subscriptions.
 - A striped storage pool provides no drive-failure redundancy.
 - Backups are separate from the server: a NAS is not a backup unless important data also exists elsewhere.
 - This project began with limited equipment and has grown through testing, learning, and gradual improvements.
