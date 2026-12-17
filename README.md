@@ -15,8 +15,8 @@ A home server built and expanded over time, primarily used for media streaming w
 | NAS platform / OS | TrueNAS SCALE 27.0.1 |
 | CPU / memory | Intel Core i5-3470 @ 3.20 GHz; 16 GB RAM (Glances reports 15.5 GiB visible) |
 | Storage | 2 × 1 TB drives configured as a stripe (no drive-failure redundancy); separate 256 GB SSD for the TrueNAS SCALE system |
-| Network | <!-- general topology only; do not publish public IPs or sensitive details --> |
-| Power / cooling | <!-- optional --> |
+| Network | Ethernet; remote access via Tailscale (no addresses or ports published) |
+| Power / cooling | Standard cooling fan; power details not confirmed |
 
 ## Initial observations
 
