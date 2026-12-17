@@ -12,7 +12,7 @@ A public build log for documenting this home NAS/server: what it is made from, h
 
 | Area | Details |
 | --- | --- |
-| NAS platform / OS | <!-- e.g. OS and version --> |
+| NAS platform / OS | TrueNAS SCALE (version to confirm) |
 | CPU / memory | <!-- model and capacity --> |
 | Storage | <!-- drive count, capacity, and layout; omit serial numbers --> |
 | Network | <!-- general topology only; do not publish public IPs or sensitive details --> |
