@@ -36,6 +36,7 @@ The NAS runs on an older Dell OptiPlex; the exact model is not yet known.
 
 | Service | Purpose |
 | --- | --- |
+| Home Assistant | Home automation; runs in a VM on the NAS |
 | Glances | System monitoring |
 | Homepage | Home-server dashboard |
 | Immich | Photo and video library |
