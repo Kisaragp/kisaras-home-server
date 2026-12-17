@@ -75,9 +75,10 @@ A single motion-triggered automation combines an audible alert with workstation 
 
 1. Find a compatible used PC and check its CPU, RAM, storage, and power requirements.
 2. Start with enough RAM for your intended apps; 8 GB is a basic starting point, but 16 GB is a more comfortable target for the current setup.
-3. Install TrueNAS SCALE and create a small, clearly labeled test configuration before storing important data.
-4. Configure storage, networking, and remote access carefully, keeping private addresses and ports out of public documentation.
-5. Add apps one at a time and test backups before relying on the server for important photos or files.
+3. Download the [TrueNAS SCALE / Community Edition ISO](https://www.truenas.com/download/) and use it to install TrueNAS. Create a small, clearly labeled test configuration before storing important data.
+4. For Home Assistant in a TrueNAS VM, use the official [Home Assistant OS KVM installation guide](https://www.home-assistant.io/installation/linux/) to download its VM image. It is a QCOW2 image, not an ISO.
+5. Configure storage, networking, and remote access carefully, keeping private addresses and ports out of public documentation.
+6. Add apps one at a time and test backups before relying on the server for important photos or files.
 
 ## Storage and data protection
 
