@@ -14,6 +14,8 @@ I started with a low-budget, second-hand setup at age 14, then kept adding hardw
 
 The goal of this project is to show that a useful home server does not need to start expensive. A used PC, a little storage, and room to learn can be enough to begin.
 
+I used to pay for iCloud and Google Drive for storage. I now use my own server for the same kind of photo and file storage, with Immich for my photo and video library and Nextcloud for file sync, so I no longer pay for either subscription.
+
 ## At a glance
 
 | Area | Details |
