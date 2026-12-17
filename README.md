@@ -1,5 +1,7 @@
 # Kisara's Home Server
 
+I'm an 18-year-old sixth form student who started building this home server when I was 14, using limited equipment and learning as I went. This repository is a beginner-friendly record of what I built, what I learned, and how you can do it too with your own hardware and a willingness to experiment.
+
 A public build log for documenting this home NAS/server: what it is made from, how it is configured, and what I learned building and maintaining it. This repository is a starter template; replace the prompts below with details you have reviewed and are comfortable sharing.
 
 > **Before publishing:** Never commit passwords, tokens, private keys, recovery codes, personal files, or unredacted configuration backups. Review screenshots and examples for public IPs, private hostnames, usernames, and other identifying details. Use placeholders in public examples.
