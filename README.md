@@ -34,18 +34,18 @@ The NAS runs on an older Dell OptiPlex; the exact model is not yet known.
 
 ## Software and services
 
-| Service | Purpose | Notes |
-| --- | --- | --- |
-| Glances | System monitoring | Running when checked in TrueNAS Apps (2026-12-17) |
-| Homepage | Home-server dashboard | Running when checked in TrueNAS Apps (2026-12-17) |
-| Immich | Photo and video library | Running when checked in TrueNAS Apps (2026-12-17) |
-| Jellyfin | Media server | Running when checked in TrueNAS Apps (2026-12-17) |
-| n8n | Workflow automation | Running when checked in TrueNAS Apps (2026-12-17) |
-| Nextcloud | File sync and collaboration | Running when checked in TrueNAS Apps (2026-12-17) |
-| Prowlarr | Indexer management | Running when checked in TrueNAS Apps (2026-12-17) |
-| qBittorrent | BitTorrent client | Running when checked in TrueNAS Apps (2026-12-17) |
-| Radarr | Movie library automation | Running when checked in TrueNAS Apps (2026-12-17) |
-| Seerr | Media request management | Running when checked in TrueNAS Apps (2026-12-17) |
+| Service | Purpose |
+| --- | --- |
+| Glances | System monitoring |
+| Homepage | Home-server dashboard |
+| Immich | Photo and video library |
+| Jellyfin | Media server |
+| n8n | Workflow automation |
+| Nextcloud | File sync and collaboration |
+| Prowlarr | Indexer management |
+| qBittorrent | BitTorrent client |
+| Radarr | Movie library automation |
+| Seerr | Media request management |
 
 ## Architecture
 
