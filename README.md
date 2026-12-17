@@ -1,0 +1,76 @@
+# Kisara's Home Server
+
+A public build log for documenting this home NAS/server: what it is made from, how it is configured, and what I learned building and maintaining it. This repository is a starter template; replace the prompts below with details you have reviewed and are comfortable sharing.
+
+> **Before publishing:** Never commit passwords, tokens, private keys, recovery codes, personal files, or unredacted configuration backups. Review screenshots and examples for public IPs, private hostnames, usernames, and other identifying details. Use placeholders in public examples.
+
+## Overview
+
+<!-- In a few sentences, explain what the server does and what motivated the build. -->
+
+## At a glance
+
+| Area | Details |
+| --- | --- |
+| NAS platform / OS | <!-- e.g. OS and version --> |
+| CPU / memory | <!-- model and capacity --> |
+| Storage | <!-- drive count, capacity, and layout; omit serial numbers --> |
+| Network | <!-- general topology only; do not publish public IPs or sensitive details --> |
+| Power / cooling | <!-- optional --> |
+
+## Hardware
+
+<!-- List components, what they do, and any build notes. Avoid serial numbers and purchase/account details. -->
+
+## Software and services
+
+| Service | Purpose | Notes |
+| --- | --- | --- |
+| <!-- service --> | <!-- purpose --> | <!-- omit credentials and private URLs --> |
+
+## Architecture
+
+<!-- Add a simple diagram of the major components and data flow. Keep addresses, hostnames, and access details generic. -->
+
+```text
+[Clients] --> [Home network] --> [NAS / services] --> [Storage]
+```
+
+## Setup
+
+1. <!-- Prepare hardware and install the operating system. -->
+2. <!-- Configure storage and networking. -->
+3. <!-- Install and configure services using sanitized examples. -->
+4. <!-- Verify backups and recovery before relying on the system. -->
+
+## Storage and data protection
+
+<!-- Describe the storage layout, redundancy (if any), snapshots, and recovery process. Redundancy is not a backup. -->
+
+## Backups and recovery
+
+<!-- Explain what is backed up, where backups are stored, how often they run, and how restoration is tested. Do not include backup credentials or private locations. -->
+
+## Security and remote access
+
+<!-- Describe the approach at a high level. Do not publish credentials, real access links, public IPs, or a detailed map of exposed services. -->
+
+## Maintenance and monitoring
+
+<!-- Updates, health checks, alerts, drive replacement, and routine maintenance. -->
+
+## Lessons learned
+
+<!-- What worked, what did not, and what you would change next time. -->
+
+## Troubleshooting
+
+<!-- Common issues and safe, reproducible steps to diagnose them. Redact logs before sharing. -->
+
+## Photos and diagrams
+
+<!-- Add reviewed images with identifying details removed. -->
+
+## License
+
+<!-- Choose a license if you want others to reuse this documentation or its examples. -->
