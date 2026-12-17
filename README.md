@@ -6,7 +6,7 @@ A public build log for documenting this home NAS/server: what it is made from, h
 
 ## Overview
 
-<!-- In a few sentences, explain what the server does and what motivated the build. -->
+A home server built and expanded over time, primarily used for media streaming with Jellyfin, photo management with Immich, and file sync with Nextcloud.
 
 ## At a glance
 
